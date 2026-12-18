@@ -25,9 +25,9 @@
   - **Manual mode:** Lock any of the 16 animations, and tap Vault Boy anytime to replay or trigger a break.
 - **6 Phosphor CRT Color Themes:** Green, Amber, Red, Silver, Cyan, and Gold (plus toggleable CRT scanlines).
 - **6 Footer Logos:** Fallout, New Vegas, Vault-Tec, Nuka-Cola, RobCo, and West Tek.
-- **Live Complications:** Real step counter, heart rate (`sensorfwd`), battery bar, and live weather (Open-Meteo over Watch Wi-Fi or automatically via the [AsteroidSync+](https://github.com/KeyDouCom/AsteroidSyncPlus) BLE Bridge).
+- **Live Stats & Weather:** Real step counter, heart rate (`sensorfwd`), battery bar, and automatic weather (uses AsteroidOS's built-in synced weather out of the box and upgrades to live Open-Meteo when Watch Wi-Fi or the [AsteroidSync+](https://github.com/KeyDouCom/AsteroidSyncPlus) BLE Bridge is available).
+- **Quick Tap Shortcuts:** Tap the **Date** on the left to open Calendar, tap the **Heart** on the right to open the Heart Rate monitor, tap **Vault Boy** to replay/trigger an animation, and tap the **Footer** banner to open Pip-Boy Config.
 - **Glowing Phosphor AOD:** Minimal horizontal `HH:MM` Monofonto clock with CRT glow on pure AMOLED black (respects AsteroidOS's global Burn-in Protection setting).
-- **On-Watch Config Menu:** Tap the footer banner anytime to customize colors, animation, loop/on-wake playback, footer logo, scanlines, and `°C / °F`.
 
 ---
 
