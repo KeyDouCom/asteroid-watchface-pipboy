@@ -1,0 +1,57 @@
+{
+  "id": "watchface-pipboy",
+  "type": "watchface",
+  "category": "pop_culture, retro",
+  "name": "Pip-Boy 3000",
+  "author": "KeyDouCom",
+  "license": "GPL-3.0",
+  "source_url": "https://github.com/KeyDouCom/asteroid-watchface-pipboy",
+  "version": "v1.0.0",
+  "size_kb": 749,
+  "requires_bridge": false,
+  "icon": "https://raw.githubusercontent.com/KeyDouCom/asteroid-watchface-pipboy/main/screenshots/icon.png",
+  "description": "Animated Fallout Pip-Boy 3000 watchface for AsteroidOS 2.x smartwatches, ported from WF-Pipboy-Remake by KirillCh143. Features all 16 Vault Boy animations (with BY HOUR time-of-day schedule, AUTO random breaks, or manual selection), 6 phosphor CRT color themes (Green, Amber, Red, Silver, Cyan, Gold), 6 footer logos, live step counter, heart rate, weather (Wi-Fi or AsteroidSync+ BLE Bridge), CRT scanlines, built-in on-watch config menu, and a minimal glowing phosphor Always-On Display.",
+  "changelog": "Initial release v1.0.0 \u2014 All 16 Vault Boy animations (207 frames), BY HOUR + AUTO modes, 6 CRT palettes, 6 footer logos, live steps/HR/weather via non-blocking libpipboysensors plugin, and glowing phosphor AOD.",
+  "screenshots": [
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-watchface-pipboy/main/screenshots/main.png",
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-watchface-pipboy/main/screenshots/settings.png",
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-watchface-pipboy/main/screenshots/aod.png"
+  ],
+  "arch": {
+    "armv7l": {
+      "url": "https://github.com/KeyDouCom/asteroid-watchface-pipboy/releases/download/v1.0.0/asteroid-watchface-pipboy-armv7.tar.gz",
+      "sha256": "0c6e16ec2840c09521fce6f95431d9743961bdcc2c5e5a82d5162c5d7ebf7912"
+    }
+  },
+  "install": {
+    "check_path": "/usr/share/asteroid-launcher/watchfaces/018-pipboy-3000.qml",
+    "systemd_user_service": "",
+    "files": [
+      {
+        "src": "018-pipboy-3000.qml",
+        "dest": "/usr/share/asteroid-launcher/watchfaces/018-pipboy-3000.qml",
+        "chmod": "644"
+      },
+      {
+        "src": "preview_182.png",
+        "dest": "/usr/share/asteroid-launcher/watchfaces-preview/182/018-pipboy-3000.png",
+        "chmod": "644"
+      },
+      {
+        "src": "libpipboysensors.so",
+        "dest": "/usr/lib/qml/org/pipboy/sensors/libpipboysensors.so",
+        "chmod": "755"
+      },
+      {
+        "src": "qmldir",
+        "dest": "/usr/lib/qml/org/pipboy/sensors/qmldir",
+        "chmod": "644"
+      },
+      {
+        "src": "pipboy",
+        "dest": "/usr/share/asteroid-launcher/watchfaces-img/pipboy",
+        "chmod": "755"
+      }
+    ]
+  }
+}
